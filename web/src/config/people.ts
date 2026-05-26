@@ -1,0 +1,8 @@
+export const defaultPeopleOptions = [
+  "张三",
+  "李四",
+  "王五",
+  "赵六",
+  "孙七",
+];
+
